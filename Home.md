@@ -15,7 +15,7 @@ Requirements:
 
 2. Install nice-to-have tools
 
-`sudo apt-get install tshark tcpdump wireshark nmap minicom`
+    `sudo apt-get install tshark tcpdump wireshark nmap minicom`
 
 3. Configure remote-access services
 4. Map physical USB ports to strict logical devices
