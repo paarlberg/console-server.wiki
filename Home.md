@@ -31,6 +31,13 @@ Requirements:
 4. Map physical USB ports to strict logical devices
    `Copy 88-oobm.rules file to /etc/udev/rules.d/`
 5. Install ser2net package
-
+    `wget https://sourceforge.net/projects/ser2net/files/ser2net/ser2net-3.4.tar.gz/download
+     mv download ser2net-3.4.tar.gz
+     tar xzf ser2net-3.4.tar.gz
+     cd ser2net-3.4
+     ./configure
+     make
+     sudo make install`
 6. Configure ser2net
+    copy ser2net.conf to /etc/ser2net/ser2net.conf
 7. Making ser2net start on boot
