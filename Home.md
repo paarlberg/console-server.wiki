@@ -12,6 +12,7 @@ Requirements:
     `sudo apt-get update && apt-get upgrade
      sudo rpi-update`
 
+    Reboot the system
 
 2. Install nice-to-have tools
 
@@ -25,7 +26,11 @@ Requirements:
     *  5 Interfacing Options > P3 VNC
     *  7 Advanced Options > A1 Expand Filesystem 
 
+    Reboot the system
+
 4. Map physical USB ports to strict logical devices
+   `Copy 88-oobm.rules file to /etc/udev/rules.d/`
 5. Install ser2net package
+
 6. Configure ser2net
 7. Making ser2net start on boot
