@@ -18,6 +18,13 @@ Requirements:
     `sudo apt-get install tshark tcpdump wireshark nmap minicom`
 
 3. Configure remote-access services
+    `sudo raspi-config`
+    *  1 Change User Password
+    *  2 Hostname   
+    *  3 Boot Options > B1 Desktop / CLI > B1 Console
+    *  5 Interfacing Options > P3 VNC
+    *  7 Advanced Options > A1 Expand Filesystem 
+
 4. Map physical USB ports to strict logical devices
 5. Install ser2net package
 6. Configure ser2net
