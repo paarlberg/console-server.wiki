@@ -9,8 +9,8 @@ Requirements:
 
 1. Update the Raspberry Pi to the latest packages
 
-    `sudo apt-get update && apt-get upgrade
-    sudo rpi-update`
+    `sudo apt-get update && apt-get upgrade`
+    `sudo rpi-update`
 
 
 2. Install nice-to-have tools
