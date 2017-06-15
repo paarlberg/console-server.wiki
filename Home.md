@@ -9,13 +9,13 @@ Requirements:
 
 1. Update the Raspberry Pi to the latest packages
 
-    `sudo apt-get update && apt-get upgrade`
-    `sudo rpi-update`
+    `sudo apt-get update && apt-get upgrade\n 
+    sudo rpi-update`
 
 
 2. Install nice-to-have tools
 
-    `sudo apt-get install tshark tcpdump wireshark nmap minicom`
+    >sudo apt-get install tshark tcpdump wireshark nmap minicom
 
 3. Configure remote-access services
 4. Map physical USB ports to strict logical devices
