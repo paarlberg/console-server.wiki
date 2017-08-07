@@ -36,9 +36,10 @@ Requirements:
 
 6. Set static IP addresses on eth0
 
-    `interface eth0
-     static ip_address=172.17.x.5/24
+    `interface eth0`
 
-     static routers=172.17.x.1
+    `static ip_address=172.17.x.5/24`
 
-     static domain_name_servers=8.8.8.8`
+    `static routers=172.17.x.1`
+
+    `static domain_name_servers=8.8.8.8`
