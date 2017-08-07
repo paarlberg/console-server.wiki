@@ -28,6 +28,7 @@ Requirements:
     Reboot the system
 
 4. Map physical USB ports to strict logical devices
+
    `Copy 88-oobm.rules file to /etc/udev/rules.d/`
 
 5. Configure ser2net
@@ -36,6 +37,8 @@ Requirements:
 6. Set static IP addresses on eth0
 
     `interface eth0
-     static ip_address=172.17.x.5/24\n
+     static ip_address=172.17.x.5/24
+
      static routers=172.17.x.1
+
      static domain_name_servers=8.8.8.8`
