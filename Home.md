@@ -16,7 +16,7 @@ Requirements:
 
 2. Install nice-to-have tools
 
-    `sudo apt-get install tshark tcpdump wireshark nmap minicom`
+    `sudo apt-get install tshark tcpdump wireshark nmap minicom ser2net`
 
 3. Configure remote-access services
     `sudo raspi-config`
