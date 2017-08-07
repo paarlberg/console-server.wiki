@@ -32,4 +32,3 @@ Requirements:
 
 5. Configure ser2net
     copy ser2net.conf to /etc/ser2net/ser2net.conf
-6. Making ser2net start on boot
