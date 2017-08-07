@@ -9,7 +9,7 @@ Requirements:
 
 1. Update the Raspberry Pi to the latest packages
 
-    `sudo apt-get update && apt-get upgrade && sudo rpi-update`
+    `sudo apt-get update && sudo apt-get upgrade && sudo rpi-update`
 
     Reboot the system
 
