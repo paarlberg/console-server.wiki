@@ -18,6 +18,7 @@ Requirements:
     `sudo apt-get install tshark tcpdump wireshark nmap minicom ser2net`
 
 3. Configure remote-access services
+
     `sudo raspi-config`
     *  1 Change User Password
     *  2 Hostname   
